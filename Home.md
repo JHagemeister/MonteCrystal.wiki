@@ -1,4 +1,4 @@
-MonteCrystal is a software for atomistic simulation of magnetic materials. It combines the following tools:
+MonteCrystal is a software for atomistic simulations of magnetic materials. It offers to follwing tools:
 
 1) Calculation of thermal equilibrium properties with Metropolis Monte Carlo.
 
@@ -6,6 +6,6 @@ MonteCrystal is a software for atomistic simulation of magnetic materials. It co
 
 3) Calculation of eigenmodes of equilibrium states. 
 
-The program can be used interactively with a graphical user interface.
+The program can be used interactively with a graphical user interface based on Qt and OpenGL.
 
 
